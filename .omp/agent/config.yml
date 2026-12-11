@@ -40,6 +40,8 @@ compaction:
 defaultThinkingLevel: max
 providers:
   autoThinkingMaxEffort: max
+  ollama-cloud:
+    maxConcurrency: 6
 disabledProviders:
   - amazon-bedrock
   - bedrock-mantle
