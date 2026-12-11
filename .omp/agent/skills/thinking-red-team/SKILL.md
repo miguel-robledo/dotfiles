@@ -1,7 +1,7 @@
 ---
 name: thinking-red-team
 description: For authorized security review of code, auth, or APIs you control, model the attacker, map the attack surface, and report only findings with a reproducible exploit path and verified mitigation.
-disable-model-invocation: true
+disable-model-invocation: false
 ---
 
 # Red Team

@@ -52,7 +52,7 @@ disabledProviders:
 enabledModels:
   - ollama/kimi-k3.1-pro:cloud
   - ollama/deepseek-v4.1-flash:1017-cloud
-  - ollama/inkling-2-small:cloud
+  - ollama/hy4:cloud
 memory:
   backend: mnemopi
 mnemopi:
@@ -73,7 +73,7 @@ retry:
     ollama/kimi-k3.1-pro:cloud:
       - ollama/deepseek-v4.1-flash:1017-cloud
     ollama/deepseek-v4.1-flash:1017-cloud:
-      - ollama/inkling-2-small:cloud
+      - ollama/hy4:cloud
 skills:
   enablePiUser: true
   enablePiProject: false
@@ -107,3 +107,6 @@ browser:
 security:
   enabled: true
 setupVersion: 3
+hideThinkingBlock: true
+dev:
+  autoqaConsent: granted
