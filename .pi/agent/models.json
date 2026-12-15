@@ -15,8 +15,8 @@
           "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
         },
         {
-          "id": "deepseek-v4.1-flash:1017-cloud",
-          "name": "DeepSeek v4.1 Flash 1017 (Ollama cloud)",
+          "id": "deepseek-v4.1-flash:1214-cloud",
+          "name": "DeepSeek v4.1 Flash 1214 (Ollama cloud)",
           "reasoning": true,
           "input": ["text", "image"],
           "contextWindow": 1048576,

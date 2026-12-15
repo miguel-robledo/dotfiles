@@ -21,7 +21,7 @@
     "npm:pi-btw"
   ],
   "subagents": {
-    "defaultModel": "deepseek-v4.1-flash:1017-cloud",
+    "defaultModel": "deepseek-v4.1-flash:1214-cloud",
     "defaultThinking": "high",
     "maxThinking": "high",
     "modelScope": {
@@ -33,17 +33,17 @@
       "agents": {
         "reviewer": {
           "allow": [
-            "ollama/deepseek-v4.1-flash:1017-cloud"
+            "ollama/deepseek-v4.1-flash:1214-cloud"
           ]
         },
         "engineering-code-reviewer": {
           "allow": [
-            "ollama/deepseek-v4.1-flash:1017-cloud"
+            "ollama/deepseek-v4.1-flash:1214-cloud"
           ]
         },
         "oracle": {
           "allow": [
-            "ollama/deepseek-v4.1-flash:1017-cloud"
+            "ollama/deepseek-v4.1-flash:1214-cloud"
           ]
         }
       }
@@ -78,7 +78,7 @@
         ]
       },
       "reviewer": {
-        "model": "deepseek-v4.1-flash:1017-cloud",
+        "model": "deepseek-v4.1-flash:1214-cloud",
         "inheritSkills": true,
         "tools": [
           "read",
@@ -91,7 +91,7 @@
         ]
       },
       "engineering-code-reviewer": {
-        "model": "deepseek-v4.1-flash:1017-cloud",
+        "model": "deepseek-v4.1-flash:1214-cloud",
         "thinking": "high",
         "inheritSkills": true,
         "tools": [

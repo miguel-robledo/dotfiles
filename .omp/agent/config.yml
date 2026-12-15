@@ -51,7 +51,7 @@ disabledProviders:
   - llama.cpp
 enabledModels:
   - ollama/kimi-k3.1-pro:cloud
-  - ollama/deepseek-v4.1-flash:1017-cloud
+  - ollama/deepseek-v4.1-flash:1214-cloud
   - ollama/hy4:cloud
 memory:
   backend: mnemopi
@@ -60,19 +60,19 @@ mnemopi:
   noEmbeddings: true
   llmMode: smol
 modelRoles:
-  default: ollama/deepseek-v4.1-flash:1017-cloud
+  default: ollama/deepseek-v4.1-flash:1214-cloud
   slow: ollama/kimi-k3.1-pro:cloud
   plan: ollama/kimi-k3.1-pro:cloud
   review: ollama/kimi-k3.1-pro:cloud
-  smol: ollama/deepseek-v4.1-flash:1017-cloud
-  commit: ollama/deepseek-v4.1-flash:1017-cloud
-  task: ollama/deepseek-v4.1-flash:1017-cloud
-  memory: ollama/deepseek-v4.1-flash:1017-cloud
+  smol: ollama/deepseek-v4.1-flash:1214-cloud
+  commit: ollama/deepseek-v4.1-flash:1214-cloud
+  task: ollama/deepseek-v4.1-flash:1214-cloud
+  memory: ollama/deepseek-v4.1-flash:1214-cloud
 retry:
   fallbackChains:
     ollama/kimi-k3.1-pro:cloud:
-      - ollama/deepseek-v4.1-flash:1017-cloud
-    ollama/deepseek-v4.1-flash:1017-cloud:
+      - ollama/deepseek-v4.1-flash:1214-cloud
+    ollama/deepseek-v4.1-flash:1214-cloud:
       - ollama/hy4:cloud
 skills:
   enablePiUser: true

@@ -37,7 +37,7 @@ export interface WatchSettings {
 export const DEFAULT_WATCH: WatchSettings = {
 	enabled: true,
 	provider: "ollama",
-	model: "deepseek-v4.1-flash:1017-cloud",
+	model: "deepseek-v4.1-flash:1214-cloud",
 	timeoutMs: 12_000,
 	maxTokens: 120,
 	maxCatalog: 70,
