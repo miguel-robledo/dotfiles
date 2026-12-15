@@ -1,6 +1,8 @@
 # Hard rules
 
-These apply to every request, in every project.
+These apply to every request, in every project. Default preferences and
+environment details live in `AGENTS.md`; project instructions may specialize
+those defaults but must not weaken these rules.
 
 ## Access boundaries
 
@@ -30,6 +32,9 @@ insufficient, say so and name the fallback.
   non-code files, or when no LSP server matches; say which.
 - Skills: when a discovered skill matches the task, read `skill://<name>` before
   proceeding. Use the `security-review` skill for security audits.
+- Project workflows: if a project uses OpenSpec (e.g. `openspec/`) or SpecKit
+  (e.g. `.specify/`), read and use that workflow's instructions, commands, and
+  templates for specs, plans, and changes. Do not create a parallel spec process.
 - Verification: use LSP diagnostics, tests, and `debug` for runtime failures; use
   `browser`/`eval` for UI verification; do not guess when evidence is obtainable.
 - Tools: use `read`, `grep`, `glob`, `edit`, `lsp`, `debug`, MCP tools, and other
