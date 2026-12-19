@@ -88,6 +88,8 @@ skills:
     - using-git-worktrees
     - using-superpowers
     - writing-plans
+    - test-driven-development
+    - systematic-debugging
   setupVersion: 3
 task:
   enableLsp: true

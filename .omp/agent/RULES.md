@@ -21,6 +21,7 @@ those defaults but must not weaken these rules.
   proves it and read the result. Report the actual output, including failures.
 - When evidence contradicts the requested approach, say so and propose the
   better path instead of following it silently.
+- A build, typecheck, or test that does not exercise the changed behavior is not proof. Exercise the real artifact (run the command, drive the UI, read the stored value) and report what you observed. If you cannot run it, say what remains unverified.
 
 ## Capability use
 
@@ -63,3 +64,9 @@ Present researched options with trade-offs and a recommendation before acting on
 
 State the default in one line whenever you proceed without asking. A silent
 default is the failure this section exists to prevent.
+
+## Code and context hygiene
+
+- Comments document public APIs, license terms, external links, or non-obvious constraints code cannot express. Do not add comments that narrate code or justify a workaround.
+- When the same agent mistake repeats, fix the shared cause at the highest enforceable layer: architecture, then types/lint/CI, then tests, then docs. Prove the new check fails on a real past occurrence. Use /skill:correct-agent-mistakes when asked to stop one.
+- Keep agent-facing markdown short; task-specific procedures belong in on-demand skills, not always-on instruction files.
