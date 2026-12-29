@@ -1,6 +1,7 @@
 ---
 name: maintain-verification-skill
 description: Use when a project's verification skill or feature map needs a source and live accuracy pass, or runs /skill:maintain-verification-skill.
+disable-model-invocation: false
 ---
 
 # Maintain a verification skill

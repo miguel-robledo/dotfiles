@@ -75,6 +75,7 @@ __pycache__/
 !.omp/agent/lsp.json
 !.omp/agent/hooks
 !.omp/agent/skills
+!.omp/agent/prompts
 !.omp/agent/agents
 !.omp/agent/extensions
 !.omp/plugins

@@ -1,6 +1,7 @@
 ---
 name: create-formal-verification-skill
 description: Use when the user wants a project-local formal verification skill, asks to model-check a race or prove an invariant, or when concurrency, retries, state machines, parsers, or unsafe code need more than tests.
+disable-model-invocation: false
 ---
 
 # Create a formal verification skill

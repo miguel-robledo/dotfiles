@@ -1,6 +1,7 @@
 ---
 name: audit-agent-context
 description: Use when the user asks to prune agent-facing markdown or clean up code comments, or runs /skill:audit-agent-context. Converts enforceable prose into checks, removes narrating comments and stale instructions, and keeps only judgment and external constraints.
+disable-model-invocation: false
 ---
 
 # Audit Agent Context

@@ -1,6 +1,7 @@
 ---
 name: create-verification-skill
 description: Use when a project has no scripted way to drive its real app and prove behavior, or runs /skill:create-verification-skill. Generates a project-local OMP verification skill and feature map for UI, CLI/TUI, desktop, or service surfaces.
+disable-model-invocation: false
 ---
 
 # Create Verification Skill

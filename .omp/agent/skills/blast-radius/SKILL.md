@@ -1,6 +1,7 @@
 ---
 name: blast-radius
 description: Use when the user asks what a change could break outside the diff, asks for a blast-radius review, or wants a small diff reviewed before shipping.
+disable-model-invocation: false
 ---
 
 # Blast radius

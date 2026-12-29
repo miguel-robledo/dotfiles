@@ -1,6 +1,7 @@
 ---
 name: reframe
 description: Use when the user wants expert vocabulary for what they are building, or asks to reframe an idea or problem.
+disable-model-invocation: false
 ---
 
 Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.

@@ -1,6 +1,7 @@
 ---
 name: statechart
 description: Use when the user asks to check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid, report shortest bug paths, proof trees, gaps, failing steps, native code, or custom axioms, or runs /skill:statechart.
+disable-model-invocation: false
 ---
 
 # Statechart

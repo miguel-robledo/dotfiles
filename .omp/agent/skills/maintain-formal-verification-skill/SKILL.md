@@ -1,6 +1,7 @@
 ---
 name: maintain-formal-verification-skill
 description: Use when a project's formal verification may have drifted from the code, or after merges and refactors touched verified code without rechecking it, or runs /skill:maintain-formal-verification-skill.
+disable-model-invocation: false
 ---
 
 # Maintain a formal verification skill
