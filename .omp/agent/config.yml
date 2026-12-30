@@ -62,9 +62,9 @@ mnemopi:
   noEmbeddings: true
   llmMode: smol
 modelRoles:
-  default: openai-codex/gpt-6.2-sol:high
-  slow: openai-codex/gpt-6.3-astra:medium
-  plan: openai-codex/gpt-6.3-astra:high
+  default: ollama/deepseek-v4.1-flash:1214-cloud:max
+  slow: openai-codex/gpt-6.2-sol:max
+  plan: openai-codex/gpt-6.3-astra:xhigh
   review: ollama/kimi-k3.1-pro:cloud:max
   smol: ollama/deepseek-v4.1-flash:1214-cloud:max
   commit: ollama/deepseek-v4.1-flash:1214-cloud:max
@@ -72,11 +72,7 @@ modelRoles:
   memory: ollama/deepseek-v4.1-flash:1214-cloud:max
 retry:
   fallbackChains:
-    "openai-codex/gpt-6.2-sol":
-      - ollama/deepseek-v4.1-flash:1214-cloud:max
-      - ollama/glm-5.4:cloud:max
-    "openai-codex/gpt-6.3-astra":
-      - openai-codex/gpt-6.2-sol
+    "openai-codex/*":
       - ollama/kimi-k3.1-pro:cloud:max
       - ollama/deepseek-v4.1-flash:1214-cloud:max
       - ollama/glm-5.4:cloud:max
