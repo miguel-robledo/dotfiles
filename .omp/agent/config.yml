@@ -76,6 +76,7 @@ retry:
       - ollama/deepseek-v4.1-flash:1214-cloud:max
       - ollama/glm-5.4:cloud:max
     "openai-codex/gpt-6.3-astra":
+      - openai-codex/gpt-6.2-sol
       - ollama/kimi-k3.1-pro:cloud:max
       - ollama/deepseek-v4.1-flash:1214-cloud:max
       - ollama/glm-5.4:cloud:max
