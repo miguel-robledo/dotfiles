@@ -1,5 +1,3 @@
-// Blocks reads and writes of credential material across auto-approved file tools.
-// Bash/eval are exec-tier; their payloads are also screened for protected paths.
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -12,21 +10,17 @@ const PROTECTED_REASON =
   "~/Documents/servers is a protected directory. Ask the user to handle it directly.";
 
 const RULES: Rule[] = [
-  // Explicitly protected project directory.
   {
     re: /(^|\/)Documents\/servers(\/|$)/i,
     reason: PROTECTED_REASON,
   },
-  // Environment files, except checked-in templates.
   {
     re: /(^|\/)\.env(?:$|\.)/i,
     allow: /(^|\/)\.env\.(?:example|sample|template|schema|dist|defaults)$/i,
   },
   { re: /(^|\/)\.envrc$/i },
-  // Private keys and key stores.
   { re: /\.(?:pem|key|p12|pfx|kdbx)$/i },
   { re: /(^|\/)id_(?:rsa|ed25519|ecdsa|dsa)(?:\.pub)?$/i },
-  // Tool and cloud credential stores.
   { re: /(^|\/)\.ssh(\/|$)/i },
   { re: /(^|\/)\.aws(\/|$)/i },
   { re: /(^|\/)\.gnupg(\/|$)/i },
@@ -50,7 +44,6 @@ const RULES: Rule[] = [
   { re: /(^|\/)\.codex\/auth\.json$/i },
   { re: /(^|\/)\.gemini\/oauth_creds\.json$/i },
   { re: /(^|\/)\.omp\/(?:profiles\/[^/]+\/)?agent\/agent\.db$/i },
-  // System credential stores.
   { re: /^\/(?:etc\/(?:shadow|gshadow|sudoers(?:\.d\/.*)?)|root\/\.ssh)(?:\/|$)/i },
 ];
 
@@ -101,7 +94,6 @@ function expandHome(value: string): string {
 
 function resolveTargets(raw: string, cwd: string): string[] {
   const targets = new Set<string>();
-  // grep accepts semicolon-delimited path lists.
   for (const part of raw.split(";")) {
     let value = part.trim();
     if (!value) continue;
@@ -135,8 +127,6 @@ function realPaths(target: string): string[] {
   try {
     paths.push(fs.realpathSync(target));
   } catch {
-    // Target does not exist yet; resolve its nearest existing parent so a
-    // symlinked directory cannot hide a credential file.
     try {
       let dir = path.dirname(target);
       const tail = [path.basename(target)];
@@ -148,9 +138,7 @@ function realPaths(target: string): string[] {
         tail.unshift(path.basename(dir));
         dir = path.dirname(dir);
       }
-    } catch {
-      // Keep the lexical path.
-    }
+    } catch {}
   }
   return paths;
 }

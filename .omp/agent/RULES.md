@@ -67,6 +67,7 @@ default is the failure this section exists to prevent.
 
 ## Code and context hygiene
 
-- Comments document public APIs, license terms, external links, or non-obvious constraints code cannot express. Do not add comments that narrate code or justify a workaround.
+- Do not write code comments. Comments go stale and are not enforceable; make intent obvious through names, types, structure, tests, or lint. Only legally required license headers may remain.
+- In React product code, ban `useEffect`. Derive state during render, handle interactions in event handlers, and use keys, component boundaries, or framework/server APIs instead. Allow `useEffect` only inside framework internals or third-party APIs that require it.
 - When the same agent mistake repeats, fix the shared cause at the highest enforceable layer: architecture, then types/lint/CI, then tests, then docs. Prove the new check fails on a real past occurrence. Use /skill:correct-agent-mistakes when asked to stop one.
 - Keep agent-facing markdown short; task-specific procedures belong in on-demand skills, not always-on instruction files.

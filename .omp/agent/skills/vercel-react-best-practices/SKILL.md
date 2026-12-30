@@ -9,6 +9,8 @@ metadata:
 
 # Vercel React Best Practices
 
+> Setup override: product React code must not use `useEffect`. Rules below that use `useEffect` apply only to framework or third-party internals; in product code derive state during render, use event handlers, keys, or framework APIs instead.
+
 Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel. Contains 70 rules across 8 categories, prioritized by impact to guide automated refactoring and code generation.
 
 ## When to Apply

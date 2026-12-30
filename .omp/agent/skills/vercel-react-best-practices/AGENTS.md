@@ -1,5 +1,7 @@
 # React Best Practices
 
+> **Setup override:** product React code must not use `useEffect`. Any rule below that uses `useEffect` applies only to framework or third-party internals.
+
 **Version 1.0.0**  
 Vercel Engineering  
 January 2026
