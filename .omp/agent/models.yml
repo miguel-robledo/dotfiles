@@ -8,6 +8,11 @@ providers:
         name: Kimi K3.1 Pro (Ollama cloud)
         reasoning: true
         tokenizer: kimi-k2
+        thinking:
+          mode: effort
+          efforts: [max]
+          defaultLevel: max
+          requiresEffort: true
         input: [text, image]
         contextWindow: 1048576
         maxTokens: 32768
@@ -15,12 +20,23 @@ providers:
         name: DeepSeek v4.1 Flash 1214 (Ollama cloud)
         reasoning: true
         tokenizer: deepseek-v3
+        thinking:
+          mode: effort
+          efforts: [max]
+          defaultLevel: max
+          requiresEffort: true
         input: [text, image]
         contextWindow: 1048576
         maxTokens: 32768
-      - id: hy4:cloud
-        name: Hy4 (Ollama cloud)
+      - id: glm-5.4:cloud
+        name: GLM-5.4 (Ollama cloud)
         reasoning: true
+        tokenizer: glm5
+        thinking:
+          mode: effort
+          efforts: [max]
+          defaultLevel: max
+          requiresEffort: true
         input: [text, image]
         contextWindow: 1048576
         maxTokens: 32768

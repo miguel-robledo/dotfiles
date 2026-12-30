@@ -50,9 +50,11 @@ disabledProviders:
   - lm-studio
   - llama.cpp
 enabledModels:
+  - openai-codex/gpt-6.2-sol
+  - openai-codex/gpt-6.3-astra
   - ollama/kimi-k3.1-pro:cloud
   - ollama/deepseek-v4.1-flash:1214-cloud
-  - ollama/hy4:cloud
+  - ollama/glm-5.4:cloud
 memory:
   backend: mnemopi
 mnemopi:
@@ -60,20 +62,28 @@ mnemopi:
   noEmbeddings: true
   llmMode: smol
 modelRoles:
-  default: ollama/deepseek-v4.1-flash:1214-cloud
-  slow: ollama/kimi-k3.1-pro:cloud
-  plan: ollama/kimi-k3.1-pro:cloud
-  review: ollama/kimi-k3.1-pro:cloud
-  smol: ollama/deepseek-v4.1-flash:1214-cloud
-  commit: ollama/deepseek-v4.1-flash:1214-cloud
-  task: ollama/deepseek-v4.1-flash:1214-cloud
-  memory: ollama/deepseek-v4.1-flash:1214-cloud
+  default: openai-codex/gpt-6.2-sol:high
+  slow: openai-codex/gpt-6.3-astra:medium
+  plan: openai-codex/gpt-6.3-astra:high
+  review: ollama/kimi-k3.1-pro:cloud:max
+  smol: ollama/deepseek-v4.1-flash:1214-cloud:max
+  commit: ollama/deepseek-v4.1-flash:1214-cloud:max
+  task: ollama/deepseek-v4.1-flash:1214-cloud:max
+  memory: ollama/deepseek-v4.1-flash:1214-cloud:max
 retry:
   fallbackChains:
+    "openai-codex/gpt-6.2-sol":
+      - ollama/deepseek-v4.1-flash:1214-cloud:max
+      - ollama/glm-5.4:cloud:max
+    "openai-codex/gpt-6.3-astra":
+      - ollama/kimi-k3.1-pro:cloud:max
+      - ollama/deepseek-v4.1-flash:1214-cloud:max
+      - ollama/glm-5.4:cloud:max
     ollama/kimi-k3.1-pro:cloud:
-      - ollama/deepseek-v4.1-flash:1214-cloud
+      - ollama/deepseek-v4.1-flash:1214-cloud:max
+      - ollama/glm-5.4:cloud:max
     ollama/deepseek-v4.1-flash:1214-cloud:
-      - ollama/hy4:cloud
+      - ollama/glm-5.4:cloud:max
 skills:
   enablePiUser: true
   enablePiProject: false
