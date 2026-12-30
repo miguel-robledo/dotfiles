@@ -59,7 +59,7 @@ memory:
   backend: mnemopi
 mnemopi:
   scoping: per-project-tagged
-  noEmbeddings: true
+  noEmbeddings: false
   llmMode: smol
 modelRoles:
   default: ollama/deepseek-v4.1-flash:1214-cloud:max
