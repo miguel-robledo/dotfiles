@@ -63,9 +63,9 @@ mnemopi:
   llmMode: smol
 modelRoles:
   default: ollama/deepseek-v4.1-flash:1214-cloud:max
-  slow: openai-codex/gpt-6.2-sol:max
-  plan: openai-codex/gpt-6.3-astra:xhigh
-  review: ollama/kimi-k3.1-pro:cloud:max
+  slow: openai-codex/gpt-6.2-sol:medium
+  plan: openai-codex/gpt-6.3-astra:medium
+  review: openai-codex/gpt-6.2-sol:medium
   smol: ollama/deepseek-v4.1-flash:1214-cloud:max
   commit: ollama/deepseek-v4.1-flash:1214-cloud:max
   task: ollama/deepseek-v4.1-flash:1214-cloud:max
@@ -102,8 +102,8 @@ task:
   enableLsp: true
   maxEffort: max
   agentModelOverrides:
-    reviewer: "@review:max"
-    security-reviewer: "@review:max"
+    reviewer: "@review"
+    security-reviewer: "@review"
     task: "@task:max"
     sonic: "@smol:max"
     scout: "@smol:max"
